@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><!-- Faderhaus-Icon Alu: Frontplatte mit Display, Drehknopf und LED, Symbol in Plugin-Farbe --><defs><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".55" stop-color="#d5d8dd"/><stop offset="1" stop-color="#b0b4bb"/></linearGradient>
+<filter id="br" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.003 0.8" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101216"/><stop offset="1" stop-color="#1d2026"/></linearGradient>
+<radialGradient id="dg" cx="128" cy="92" r="96" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c78bff" stop-opacity="0.14"/><stop offset="1" stop-color="#c78bff" stop-opacity="0"/></radialGradient>
+<radialGradient id="k" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#fbfcfd"/><stop offset=".6" stop-color="#cbcfd5"/><stop offset="1" stop-color="#8d929a"/></radialGradient>
+<radialGradient id="sc" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8a8f97"/></radialGradient>
+<radialGradient id="led" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#c78bff"/><stop offset="1" stop-color="#c78bff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="8" y="8" width="240" height="240" rx="52" fill="url(#p)"/><rect x="8" y="8" width="240" height="240" rx="52" filter="url(#br)"/><rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#fff" stroke-opacity=".7"/><g transform="translate(36 36)"><circle r="6.5" fill="url(#sc)" stroke="#000" stroke-opacity=".3"/><path d="M-3.6 -1.8L3.6 1.8" stroke="#000" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/></g><g transform="translate(220 36)"><circle r="6.5" fill="url(#sc)" stroke="#000" stroke-opacity=".3"/><path d="M-3.6 -1.8L3.6 1.8" stroke="#000" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/></g><g transform="translate(36 220)"><circle r="6.5" fill="url(#sc)" stroke="#000" stroke-opacity=".3"/><path d="M-3.6 -1.8L3.6 1.8" stroke="#000" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/></g><g transform="translate(220 220)"><circle r="6.5" fill="url(#sc)" stroke="#000" stroke-opacity=".3"/><path d="M-3.6 -1.8L3.6 1.8" stroke="#000" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/></g>
+<rect x="54" y="46" width="148" height="100" rx="14" fill="url(#d)" stroke="#000" stroke-opacity=".55" stroke-width="2"/><rect x="54" y="46" width="148" height="100" rx="14" fill="url(#dg)"/>
+<g transform="translate(128.0 96.0) scale(0.449) translate(-132.0 -128.0)"><g opacity="1"><g fill="none" stroke="#c78bff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 212 V84 L128 44 L152 84 V212 Z M128 44 V212"/>
+    <path d="M104 212 H60 V146 L78 116 L104 140"/>
+    <path d="M152 212 H204 V122 L182 92 L152 128"/>
+  </g></g></g>
+<path d="M78.8 215.2L73.8 220.2M70.0 194.0L63.0 194.0M78.8 172.8L73.8 167.8M100.0 164.0L100.0 157.0M121.2 172.8L126.2 167.8M130.0 194.0L137.0 194.0M121.2 215.2L126.2 220.2" stroke="#8a8f97" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+<circle cx="100" cy="196" r="23" fill="#000" fill-opacity=".18"/><circle cx="100" cy="194" r="22" fill="url(#k)" stroke="#000" stroke-opacity=".35"/>
+<path d="M100 194L110.6 183.4" stroke="#2a2d33" stroke-width="5" stroke-linecap="round"/>
+<circle cx="164" cy="186" r="15" fill="url(#led)"/><circle cx="164" cy="186" r="6" fill="#c78bff" stroke="#000" stroke-opacity=".4"/>
+<path d="M152 206h24" stroke="#000" stroke-opacity=".25" stroke-width="4" stroke-linecap="round"/>
+</svg>
